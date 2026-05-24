@@ -1,0 +1,55 @@
+{
+  "animals": [
+    {
+      "id": "camel-1",
+      "name": "Layali",
+      "species": "camel"
+    },
+    {
+      "id": "camel-2",
+      "name": "Barq",
+      "species": "camel"
+    },
+    {
+      "id": "horse-1",
+      "name": "Naseem",
+      "species": "arabian_horse"
+    }
+  ],
+  "pedigrees": [
+    {
+      "animal_id": "camel-1",
+      "parent_id": "camel-2",
+      "role": "sire"
+    },
+    {
+      "animal_id": "horse-1",
+      "parent_id": "horse-ancestor",
+      "role": "dam"
+    }
+  ],
+  "race_entries": [
+    {
+      "animal_id": "camel-1",
+      "distance_m": 4000,
+      "time_s": 360,
+      "splits_s": [
+        92,
+        88,
+        91,
+        89
+      ]
+    },
+    {
+      "animal_id": "camel-2",
+      "distance_m": 4000,
+      "time_s": 390,
+      "splits_s": [
+        98,
+        96,
+        97,
+        99
+      ]
+    }
+  ]
+}

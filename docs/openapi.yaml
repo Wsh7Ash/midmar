@@ -1,0 +1,75 @@
+openapi: "3.1.0"
+info:
+  title: "Midmar API"
+  version: "0.1.0"
+  description: "Heritage-sport registry, pedigree, race-performance, and breeding analytics."
+servers:
+  -
+    url: "http://localhost:8000"
+paths:
+  /health:
+    get:
+      summary: "Health check"
+      responses:
+        200:
+          description: "OK"
+  /api/v1/summary:
+    get:
+      summary: "MVP summary"
+      responses:
+        200:
+          description: "Project summary"
+  /api/v1/samples:
+    get:
+      summary: "Synthetic sample data"
+      responses:
+        200:
+          description: "Sample data"
+  /api/v1/demo/run:
+    post:
+      summary: "Run deterministic synthetic demo"
+      responses:
+        200:
+          description: "Demo result"
+  /v1/animals:
+    post:
+      summary: "Mock adapter for POST /v1/animals"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/animals/{id}/pedigree:
+    get:
+      summary: "Mock adapter for GET /v1/animals/{id}/pedigree"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/races:
+    post:
+      summary: "Mock adapter for POST /v1/races"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/analytics-runs:
+    post:
+      summary: "Mock adapter for POST /v1/analytics-runs"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/auctions/index:
+    get:
+      summary: "Mock adapter for GET /v1/auctions/index"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/import/csv:
+    post:
+      summary: "Mock adapter for POST /v1/import/csv"
+      responses:
+        200:
+          description: "Synthetic mock response"
+  /v1/export/csv:
+    get:
+      summary: "Mock adapter for GET /v1/export/csv"
+      responses:
+        200:
+          description: "Synthetic mock response"
